@@ -1,0 +1,11 @@
+<mujocoinclude>
+  <asset>
+    <!-- Repeating floor texture -->
+    <texture name="tex_floor" type="2d" file="../textures/wood3.png"/>
+    <material name="mat_floor" texture="tex_floor" texrepeat="8 8" texuniform="true" reflectance="0.15"/>
+
+    <material name="mat_wall" rgba="0.92 0.92 0.95 1" reflectance="0.1" shininess="0"/>
+    <material name="mat_ceiling" rgba="0.97 0.97 0.98 1" reflectance="0.1" shininess="0"/>
+    <material name="mat_chair" rgba="0.35 0.22 0.12 1" reflectance="0.2" shininess="0.2"/>
+  </asset>
+</mujocoinclude>

@@ -1,0 +1,19 @@
+<mujocoinclude>
+  <!--
+    IMPORTANT:
+    This include is meant to be inserted *inside* a body that already has a joint
+    (e.g. a <freejoint/>). Therefore it should NOT create a nested <body>.
+  -->
+
+  <!-- Seat -->
+  <geom type="box" pos="0 0 0.45" size="0.22 0.22 0.03" material="mat_chair" contype="1" conaffinity="1"/>
+
+  <!-- Backrest -->
+  <geom type="box" pos="0 -0.19 0.70" size="0.22 0.03 0.22" material="mat_chair" contype="1" conaffinity="1"/>
+
+  <!-- Legs -->
+  <geom type="box" pos="0.19 0.19 0.22" size="0.03 0.03 0.22" material="mat_chair" contype="1" conaffinity="1"/>
+  <geom type="box" pos="-0.19 0.19 0.22" size="0.03 0.03 0.22" material="mat_chair" contype="1" conaffinity="1"/>
+  <geom type="box" pos="0.19 -0.19 0.22" size="0.03 0.03 0.22" material="mat_chair" contype="1" conaffinity="1"/>
+  <geom type="box" pos="-0.19 -0.19 0.22" size="0.03 0.03 0.22" material="mat_chair" contype="1" conaffinity="1"/>
+</mujocoinclude>
